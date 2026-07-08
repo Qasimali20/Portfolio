@@ -12,9 +12,9 @@ export default function Navbar() {
     "About",
     "Projects",
     "Experience",
-    "Skills",
     "Achievements",
     "Research",
+    "Skills",
     // "Leadership",
     "Contact",
   ];

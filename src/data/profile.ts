@@ -42,9 +42,9 @@ export interface LeadershipRole {
 export const PROFILE_DATA = {
   name: "Muhammad Qasim Ali",
   title: "AI/ML Engineer",
-  headline: "AI/ML Engineer | Agentic AI & RAG Systems | MLOps & LLMOps | Computer Vision | Edge AI Deployment",
+  headline: "AI Engineer | Agentic AI & RAG Systems | MLOps & LLMOps | Computer Vision | Edge AI Deployment",
   tagline: "Building production-ready AI systems across RAG, computer vision, robotics, satellite imagery, and edge deployment.",
-  intro: "I am an AI/ML Engineer focused on Computer Vision, Machine Learning, Generative AI, RAG systems, MLOps, LLMOps, and edge AI deployment. I build practical AI systems that move from research and notebooks into real-world products, APIs, and user-facing applications.",
+  intro: "I am an AI Engineer focused on Computer Vision, Machine Learning, Generative AI, RAG systems, MLOps, LLMOps, and edge AI deployment. I build practical AI systems that move from research and notebooks into real-world products, APIs, and user-facing applications.",
   location: "Lahore, Pakistan",
   emails: {
     primary: "alimqasim427@gmail.com",
@@ -56,7 +56,7 @@ export const PROFILE_DATA = {
   resumePath: "/resume/Muhammad-Qasim-Ali-Resume.pdf",
   
   badges: [
-    "GIKI '26", "PITB AI Intern", "Nayatel AI Intern", "Published Research",
+    // "GIKI '26", "PITB AI Intern", "Nayatel AI Intern", "Published Research",
     "RAG Systems", "Computer Vision", "MLOps", "Edge AI"
   ],
 
@@ -101,6 +101,51 @@ export const PROFILE_DATA = {
   ] as Experience[],
 
   projects: [
+    
+    {
+      id: "humanoid-robot",
+      title: "Multimodal Humanoid Robot for Autistic Support",
+      category: "Robotics & Multimodal",
+      description: "An assistive technological framework optimized for custom robotic hardware runtimes.",
+      problem: "Single-board processing configurations bottlenecked when handling simultaneous video ingestion, translation pipelines, and localized movement controls.",
+      solution: "Designed a split-compute architecture distributing real-time Object Detection, facial metric tracking, and audio command pipelines across a parallelized dual Raspberry Pi core configuration.",
+      tech: ["Jetson Orin Nano", "Python", "OpenCV", "SpeechRecognition", "Linux Robotics"],
+      impact: ["Maintained continuous companion interactivity with zero runtime frame drops during localized visual tracking"],
+      githubUrl: "https://github.com/Qasimali20/Dhayan-FYP",
+    },
+    {
+      id: "urdu-deepfake",
+      title: "Urdu Audio DeepFake Detection",
+      category: "AI Security & Core ML",
+      description: "Audio security system trained to identify adversarial voice cloning variants in low-resource environments.",
+      problem: "Audio security architectures heavily default to English phonetic profiles, misclassifying multi-dialect South Asian speech nuances.",
+      solution: "Engineered a hybrid 2D CNN + LSTM Deep Learning model analyzing combined computational inputs from structural Mel-spectrograms and MFCC audio extractions.",
+      tech: ["CNN", "LSTM", "MFCC", "Mel-spectrograms", "Python", "Librosa"],
+      impact: ["Validated a highly reliable 92% structural verification accuracy signature for Urdu deepfake protection"],
+      githubUrl: "https://github.com/Qasimali20/Urdu-Audio-Deepfake",
+    },
+    {
+      id: "pcos-assistant",
+      title: "AI-Powered Multimodal PCOS Assistant",
+      category: "AI Security & Core ML",
+      description: "Clinical support automation layer translating imaging diagnostics and symptomatic intake data into insights.",
+      problem: "Diagnostic clinical operations lack seamless transparency, demanding explainable overlays prior to medical approval steps.",
+      solution: "Combined dynamic LangChain clinical intake document processing with a computer vision ResNet50 framework classifying scan imagery. Provided verification telemetry natively through Grad-CAM localization layers.",
+      tech: ["ResNet50", "Grad-CAM", "LangChain", "n8n Automation", "Python", "PyTorch"],
+      impact: ["Recorded a 95%+ classification accuracy score on ultrasound evaluation datasets"],
+      githubUrl: "https://github.com/Qasimali20/AI-PCOS",
+    },
+    {
+      id: "cotton-yield",
+      title: "Cotton Detection & Yield Prediction",
+      category: "Computer Vision & Geospatial",
+      description: "Precision agricultural machine vision designed for rapid multi-instance counting from field imagery.",
+      problem: "Varying shadows, foliage occlusion, and unpredictable open-air lighting variables disrupt standard bounding architectures.",
+      solution: "Optimized a localized ground deployment pipeline based on YOLOv12 targeting hyper-accurate multi-instance boll and plant structure detection.",
+      tech: ["YOLOv12", "Python", "Computer Vision", "PyTorch", "Data Augmentation"],
+      impact: ["Reached an operational mAP@0.5 score metric of 94% on dynamic native crop field data sets"],
+      githubUrl: "https://github.com/Qasimali20/Cotton-Detection",
+    },
     {
       id: "rag-chatbot",
       title: "Hybrid Search RAG Chatbot - Maryam Ki Dastak",
@@ -121,46 +166,6 @@ export const PROFILE_DATA = {
       tech: ["UNet", "Sentinel-2 Data", "MLflow", "Python", "PyTorch", "Rasterio"],
       impact: ["Achieved a definitive 0.89 Mean Intersection over Union (mIoU) score across complex terrain masks"]
     },
-    {
-      id: "humanoid-robot",
-      title: "Multimodal Humanoid Robot for Autistic Support",
-      category: "Robotics & Multimodal",
-      description: "An assistive technological framework optimized for custom robotic hardware runtimes.",
-      problem: "Single-board processing configurations bottlenecked when handling simultaneous video ingestion, translation pipelines, and localized movement controls.",
-      solution: "Designed a split-compute architecture distributing real-time Object Detection, facial metric tracking, and audio command pipelines across a parallelized dual Raspberry Pi core configuration.",
-      tech: ["Raspberry Pi", "Python", "OpenCV", "SpeechRecognition", "Linux Robotics"],
-      impact: ["Maintained continuous companion interactivity with zero runtime frame drops during localized visual tracking"]
-    },
-    {
-      id: "urdu-deepfake",
-      title: "Urdu Audio DeepFake Detection",
-      category: "AI Security & Core ML",
-      description: "Audio security system trained to identify adversarial voice cloning variants in low-resource environments.",
-      problem: "Audio security architectures heavily default to English phonetic profiles, misclassifying multi-dialect South Asian speech nuances.",
-      solution: "Engineered a hybrid 2D CNN + LSTM Deep Learning model analyzing combined computational inputs from structural Mel-spectrograms and MFCC audio extractions.",
-      tech: ["CNN", "LSTM", "MFCC", "Mel-spectrograms", "Python", "Librosa"],
-      impact: ["Validated a highly reliable 92% structural verification accuracy signature for Urdu deepfake protection"]
-    },
-    {
-      id: "pcos-assistant",
-      title: "AI-Powered Multimodal PCOS Assistant",
-      category: "AI Security & Core ML",
-      description: "Clinical support automation layer translating imaging diagnostics and symptomatic intake data into insights.",
-      problem: "Diagnostic clinical operations lack seamless transparency, demanding explainable overlays prior to medical approval steps.",
-      solution: "Combined dynamic LangChain clinical intake document processing with a computer vision ResNet50 framework classifying scan imagery. Provided verification telemetry natively through Grad-CAM localization layers.",
-      tech: ["ResNet50", "Grad-CAM", "LangChain", "n8n Automation", "Python", "PyTorch"],
-      impact: ["Recorded a 95%+ classification accuracy score on ultrasound evaluation datasets"]
-    },
-    {
-      id: "cotton-yield",
-      title: "Cotton Detection & Yield Prediction",
-      category: "Computer Vision & Geospatial",
-      description: "Precision agricultural machine vision designed for rapid multi-instance counting from field imagery.",
-      problem: "Varying shadows, foliage occlusion, and unpredictable open-air lighting variables disrupt standard bounding architectures.",
-      solution: "Optimized a localized ground deployment pipeline based on YOLOv12 targeting hyper-accurate multi-instance boll and plant structure detection.",
-      tech: ["YOLOv12", "Python", "Computer Vision", "PyTorch", "Data Augmentation"],
-      impact: ["Reached an operational mAP@0.5 score metric of 94% on dynamic native crop field data sets"]
-    }
   ] as Project[],
 
   skills: [

@@ -121,9 +121,9 @@ export default function Contact() {
       </div>
 
       <footer className="mt-24 pt-8 border-t border-slate-800/60 text-center">
-        <p className="text-slate-500 text-sm">
+        {/* <p className="text-slate-500 text-sm">
           &copy; {new Date().getFullYear()} {PROFILE_DATA.name}. Built with Next.js &mdash; engineering intelligence into products.
-        </p>
+        </p> */}
       </footer>
     </section>
   );

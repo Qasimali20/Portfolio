@@ -18,9 +18,9 @@ export default function Projects() {
         <h2 className="gradient-pink font-display font-bold text-4xl sm:text-5xl text-center">
           Featured Projects
         </h2>
-        <p className="mt-5 text-slate-400 text-center max-w-2xl mx-auto text-lg">
+        {/* <p className="mt-5 text-slate-400 text-center max-w-2xl mx-auto text-lg">
           AI/ML systems that made it out of the notebook and into production
-        </p>
+        </p> */}
       </Reveal>
 
       <div className="mt-16 max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8">

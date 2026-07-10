@@ -44,7 +44,7 @@ export const PROFILE_DATA = {
   title: "AI/ML Engineer",
   headline: "AI Engineer | Agentic AI & RAG Systems | MLOps & LLMOps | Computer Vision | Edge AI Deployment",
   tagline: "Building production-ready AI systems across RAG, computer vision, robotics, satellite imagery, and edge deployment.",
-  intro: "I am an AI Engineer focused on Computer Vision, Machine Learning, Generative AI, RAG systems, MLOps, LLMOps, and edge AI deployment. I build practical AI systems that move from research and notebooks into real-world products, APIs, and user-facing applications.",
+  intro: "I am an AI/ML Engineer focused on Computer Vision, Machine Learning, and Generative AI systems. Experienced in building RAG pipelines, deploying ML models with MLOps practices, and optimizing LLM inference for edge devices. Skilled in Python and deep learning frameworks, with a focus on scalable, production-ready AI systems",
   location: "Lahore, Pakistan",
   emails: {
     primary: "alimqasim427@gmail.com",

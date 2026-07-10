@@ -31,13 +31,7 @@ export default function About() {
             {PROFILE_DATA.title} building production-ready intelligent systems
           </h3>
 
-          <p className="mt-6 text-slate-400 leading-relaxed">{PROFILE_DATA.intro}</p>
-
-          <p className="mt-5 text-slate-400 leading-relaxed">
-            Through internships at PITB and Nayatel, I&rsquo;ve shipped RAG chatbots, satellite
-            imagery segmentation pipelines, and containerized AI services used by real people,
-            alongside published research and national robotics leadership at GIKI.
-          </p>
+          <h2 className="mt-6 text-slate-400 leading-relaxed">{PROFILE_DATA.intro}</h2>
         </Reveal>
       </div>
     </section>

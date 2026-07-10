@@ -51,7 +51,7 @@ export const PROFILE_DATA = {
   },
   socials: {
     github: "https://github.com/Qasimali20",
-    linkedin: "https://www.linkedin.com/in/muhammad-qasim-ali-ai/" 
+    linkedin: "https://www.linkedin.com/in/muhammad-qasim-ali/" 
   },
   resumePath: "/resume/Resume-Muhammad Qasim Ali.pdf",
   

@@ -53,7 +53,7 @@ export const PROFILE_DATA = {
     github: "https://github.com/Qasimali20",
     linkedin: "https://www.linkedin.com/in/muhammad-qasim-ali-ai/" 
   },
-  resumePath: "/resume/Muhammad-Qasim-Ali-Resume.pdf",
+  resumePath: "/resume/Resume-Muhammad Qasim Ali.pdf",
   
   badges: [
     // "GIKI '26", "PITB AI Intern", "Nayatel AI Intern", "Published Research",
